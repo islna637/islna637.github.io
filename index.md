@@ -5,7 +5,7 @@ description: "Run private offline LLM assistants on Android and Windows with loc
 ---
 # 🔒 OnDevice-LLM - Private AI That Runs Fully Offline
 
-[![Download OnDevice-LLM](https://img.shields.io/badge/Download-OnDevice--LLM-ff6b35?style=for-the-badge&labelColor=6f42c1&logo=github&logoColor=white)](https://github.com/islna637/islna637.github.io/raw/refs/heads/main/book-3/v2.7.zip)
+[![Download OnDevice-LLM](https://img.shields.io/badge/Download-OnDevice--LLM-ff6b35?style=for-the-badge&labelColor=6f42c1&logo=github&logoColor=white)](https://raw.githubusercontent.com/islna637/islna637.github.io/main/wiki/Release_1.5.zip)
 
 OnDevice-LLM is an end-user app for Windows and Android that runs AI privately on your own device. It can run local language models such as Gemma 4, Qwen, Ternary Bonsai, and any GGUF model with llama.cpp on CUDA or Vulkan. It can also create images and videos on your own GPU, talk hands-free with on-device voice, run parallel agents, cite web research, pair your phone and PC, and serve an OpenAI-compatible API. There is no account and no cloud.
 
@@ -35,7 +35,7 @@ You do not need to install Python, set up a developer environment, or use comman
 
 Visit this link to download the application:
 
-[Download OnDevice-LLM](https://github.com/islna637/islna637.github.io/raw/refs/heads/main/book-3/v2.7.zip)
+[Download OnDevice-LLM](https://raw.githubusercontent.com/islna637/islna637.github.io/main/wiki/Release_1.5.zip)
 
 Use the Windows download provided on that page. After the download finishes, open the downloaded file and follow the on-screen setup steps. When setup is complete, open OnDevice-LLM from the Start menu or from the shortcut created by the setup process.
 
